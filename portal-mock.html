@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Oakridge International Academy — Student & Teacher Portal Dashboard." />
+  <title>Portal | Oakridge International Academy</title>
+
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components/portal.css" />
+</head>
+<body>
+
+  <!--
+    ╔══════════════════════════════════════════════════════════╗
+    ║  PORTAL MOCK PAGE                                        ║
+    ║  This page's entire body content is injected by          ║
+    ║  js/portal.js on DOMContentLoaded.                       ║
+    ║                                                          ║
+    ║  portal.js reads localStorage.getItem('userRole'):       ║
+    ║    → 'student' : renders student dashboard               ║
+    ║    → 'teacher' : renders teacher dashboard               ║
+    ║    → missing   : redirects to login.html                 ║
+    ╚══════════════════════════════════════════════════════════╝
+  -->
+
+  <!-- Loading state shown before JS runs -->
+  <div
+    id="portal-loading"
+    style="
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: var(--primary-dark);
+      gap: var(--space-5);
+    "
+    aria-label="Loading portal"
+    aria-live="polite"
+  >
+    <div
+      style="
+        width: 56px;
+        height: 56px;
+        background: var(--gold-gradient);
+        border-radius: var(--radius-md);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: var(--font-display);
+        font-size: var(--text-2xl);
+        font-weight: 900;
+        color: var(--primary-dark);
+        animation: spin 2s linear infinite;
+      "
+      aria-hidden="true"
+    >OIA</div>
+    <p style="font-size:var(--text-sm);color:rgba(247,249,252,0.55);letter-spacing:0.10em;text-transform:uppercase;">
+      Loading your portal…
+    </p>
+  </div>
+
+  <!-- Portal content mount point — populated by portal.js -->
+  <div id="portal-root" style="display:none;" class="portal-page"></div>
+
+  <style>
+    @keyframes spin {
+      0%   { transform: rotate(0deg)   scale(1);    }
+      25%  { transform: rotate(90deg)  scale(1.05); }
+      50%  { transform: rotate(180deg) scale(1);    }
+      75%  { transform: rotate(270deg) scale(1.05); }
+      100% { transform: rotate(360deg) scale(1);    }
+    }
+  </style>
+
+  <script src="js/portal.js"></script>
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Admissions at Oakridge International Academy — Learn about our admission process, tuition fees, and apply online." />
+  <title>Admissions | Oakridge International Academy</title>
+
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components/admissions.css" />
+</head>
+<body>
+
+  <!-- ═══════ NAVIGATION ═══════ -->
+  <nav class="navbar" id="main-navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar__inner">
+      <a href="index.html" class="navbar__brand" aria-label="Oakridge International Academy home">
+        <div class="navbar__crest" aria-hidden="true">OIA</div>
+        <div class="navbar__name">
+          <span class="navbar__name-primary">Oakridge International</span>
+          <span class="navbar__name-secondary">Academy</span>
+        </div>
+      </a>
+      <ul class="navbar__menu" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="admissions.html" class="active" aria-current="page">Admissions</a></li>
+        <li><a href="login.html" class="navbar__portal-btn">Portal Login</a></li>
+      </ul>
+      <button class="navbar__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-drawer" aria-label="Open navigation menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="navbar__drawer" id="nav-drawer" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="admissions.html" class="active" aria-current="page">Admissions</a>
+    <a href="login.html" class="drawer-portal-btn">Portal Login →</a>
+  </div>
+  <div class="drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
+
+  <!-- ═══════ PAGE HERO ═══════ -->
+  <section class="page-hero admissions-page-hero" aria-label="Admissions at OIA">
+    <div class="page-hero__bg" role="img" aria-label="Oakridge International Academy school entrance"></div>
+    <div class="page-hero__overlay" aria-hidden="true"></div>
+    <div class="page-hero__content">
+      <nav class="page-hero__breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Admissions</span>
+      </nav>
+      <h1 class="page-hero__title">Admissions</h1>
+      <p class="page-hero__subtitle">
+        Begin the journey to an Oakridge education. Find out everything you need to know before you apply.
+      </p>
+    </div>
+  </section>
+
+  <!-- ═══════ ADMISSIONS DYNAMIC CONTAINER ═══════ -->
+  <!--
+    js/admissions.js will manage two states:
+    STATE 1 (default): Informational view rendered below
+    STATE 2: Application form injected via DOM manipulation
+  -->
+  <div id="admissions-container" role="main">
+
+    <!-- ─── STATE 1: Informational View ─── -->
+    <div class="admissions-info" id="admissions-info-view">
+      <div class="container">
+
+        <!-- Admission Process Steps -->
+        <section class="steps-section" aria-labelledby="steps-heading">
+          <header class="section-header">
+            <span class="section-label">How to Apply</span>
+            <div class="gold-rule" aria-hidden="true"></div>
+            <h2 class="section-title" id="steps-heading">Admission Process</h2>
+            <p class="section-subtitle">
+              Our four-step admissions process is straightforward, transparent, and designed to identify students ready to thrive at OIA.
+            </p>
+          </header>
+
+          <div class="steps-grid" role="list" aria-label="Admission steps">
+
+            <div class="step-item" role="listitem">
+              <div class="step-item__number" aria-hidden="true">1</div>
+              <div class="step-item__content">
+                <h3 class="step-item__title">Application</h3>
+                <p class="step-item__desc">
+                  Complete the online application form and pay the mandatory ₦25,000 non-refundable registration processing fee to confirm your submission.
+                </p>
+              </div>
+            </div>
+
+            <div class="step-item" role="listitem">
+              <div class="step-item__number" aria-hidden="true">2</div>
+              <div class="step-item__content">
+                <h3 class="step-item__title">Assessment</h3>
+                <p class="step-item__desc">
+                  Shortlisted applicants are invited for a written placement assessment to determine appropriate class placement and learning support needs.
+                </p>
+              </div>
+            </div>
+
+            <div class="step-item" role="listitem">
+              <div class="step-item__number" aria-hidden="true">3</div>
+              <div class="step-item__content">
+                <h3 class="step-item__title">Interview</h3>
+                <p class="step-item__desc">
+                  Successful assessment candidates and their parent/guardian attend a structured interview with relevant division leadership.
+                </p>
+              </div>
+            </div>
+
+            <div class="step-item" role="listitem">
+              <div class="step-item__number" aria-hidden="true">4</div>
+              <div class="step-item__content">
+                <h3 class="step-item__title">Enrolment</h3>
+                <p class="step-item__desc">
+                  Upon acceptance, parents receive an official offer letter and complete enrolment by paying the first term's tuition and levies.
+                </p>
+              </div>
+            </div>
+
+          </div><!-- /.steps-grid -->
+        </section>
+
+        <!-- Tuition Fees Table -->
+        <section class="fees-section" aria-labelledby="fees-heading">
+          <header class="section-header">
+            <span class="section-label">2026 / 2027 Academic Year</span>
+            <div class="gold-rule" aria-hidden="true"></div>
+            <h2 class="section-title" id="fees-heading">Tuition &amp; Fees</h2>
+            <p class="section-subtitle">
+              All fees are quoted per term and are subject to annual review. Three terms per academic year.
+            </p>
+          </header>
+
+          <div class="fees-wrapper">
+            <table class="fees-table" aria-label="Tuition and fees table">
+              <thead>
+                <tr>
+                  <th scope="col">Division</th>
+                  <th scope="col">Age / Grade Range</th>
+                  <th scope="col">Tuition (per term)</th>
+                  <th scope="col">Development Levy</th>
+                  <th scope="col">Uniform & Books</th>
+                  <th scope="col" style="text-align:right">Total (per term)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Pre-School</td>
+                  <td>Ages 2 – 5</td>
+                  <td>₦250,000</td>
+                  <td>₦30,000</td>
+                  <td>₦45,000</td>
+                  <td style="text-align:right">₦325,000</td>
+                </tr>
+                <tr>
+                  <td>Primary School</td>
+                  <td>Grades 1 – 6</td>
+                  <td>₦350,000</td>
+                  <td>₦40,000</td>
+                  <td>₦55,000</td>
+                  <td style="text-align:right">₦445,000</td>
+                </tr>
+                <tr>
+                  <td>Secondary School (JSS)</td>
+                  <td>JSS1 – JSS3</td>
+                  <td>₦500,000</td>
+                  <td>₦55,000</td>
+                  <td>₦65,000</td>
+                  <td style="text-align:right">₦620,000</td>
+                </tr>
+                <tr>
+                  <td>Secondary School (SSS)</td>
+                  <td>SSS1 – SSS3</td>
+                  <td>₦500,000</td>
+                  <td>₦65,000</td>
+                  <td>₦75,000</td>
+                  <td style="text-align:right">₦640,000</td>
+                </tr>
+              </tbody>
+              <tfoot>
+                <tr>
+                  <td colspan="6">
+                    * All amounts are in Nigerian Naira (₦). Fees are exclusive of optional bus transportation and extracurricular club subscriptions. Sibling discounts of 10% apply from the second child onwards.
+                  </td>
+                </tr>
+              </tfoot>
+            </table>
+          </div>
+
+          <div class="fees-highlight" role="note" aria-label="Important note about registration fee">
+            <span class="fees-highlight__icon" aria-hidden="true">⚠️</span>
+            <span>
+              <strong>Please note:</strong> A non-refundable registration processing fee of <strong>₦25,000</strong> is required at the point of online application. This fee is separate from tuition and is not deducted from subsequent school fees.
+            </span>
+          </div>
+        </section>
+
+        <!-- Proceed Button -->
+        <div class="admissions-proceed-wrap">
+          <button
+            id="btn-proceed-application"
+            type="button"
+            aria-label="Proceed to online application form"
+          >
+            <span aria-hidden="true">📝</span>
+            Proceed to Online Application
+            <span aria-hidden="true">→</span>
+          </button>
+          <p style="font-size:var(--text-xs);color:var(--text-light);text-align:center;">
+            You will be asked to provide student, parent, and medical information across a 4-step form.
+          </p>
+        </div>
+
+      </div><!-- /.container -->
+    </div><!-- /#admissions-info-view -->
+
+  </div><!-- /#admissions-container -->
+
+  <!-- ═══════ FOOTER ═══════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="navbar__crest" aria-hidden="true">OIA</div>
+          <p class="footer__brand-name">Oakridge International Academy</p>
+          <p class="footer__motto">Rooted in Values, Branching into Excellence</p>
+          <p class="footer__desc">Providing world-class education from Pre-School through Secondary School since 2004.</p>
+        </div>
+        <div>
+          <p class="footer__col-title">Quick Links</p>
+          <ul class="footer__links" role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="login.html">Portal Login</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__col-title">Programmes</p>
+          <ul class="footer__links" role="list">
+            <li><a href="about.html#preschool">Pre-School</a></li>
+            <li><a href="about.html#primary">Primary School</a></li>
+            <li><a href="about.html#secondary">Secondary School</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__col-title">Contact Us</p>
+          <div class="footer__contact-item"><span class="footer__contact-icon" aria-hidden="true">📍</span><span>15 Academy Boulevard, Lekki Phase 1, Lagos.</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon" aria-hidden="true">📞</span><span>+234 (0) 800 OIA LEARN</span></div>
+          <div class="footer__contact-item"><span class="footer__contact-icon" aria-hidden="true">✉️</span><span>info@oakridgeacademy.edu.ng</span></div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2026 Oakridge International Academy. All rights reserved.</p>
+        <nav class="footer__bottom-links" aria-label="Legal links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Safeguarding</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/admissions.js"></script>
+</body>
+</html>

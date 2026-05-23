@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Oakridge International Academy — A comprehensive learning journey from Pre-School through Secondary School. Rooted in Values, Branching into Excellence." />
+  <title>Oakridge International Academy | Home</title>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components/home.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════════════ -->
+  <nav class="navbar" id="main-navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar__inner">
+
+      <!-- Brand -->
+      <a href="index.html" class="navbar__brand" aria-label="Oakridge International Academy home">
+        <div class="navbar__crest" aria-hidden="true">OIA</div>
+        <div class="navbar__name">
+          <span class="navbar__name-primary">Oakridge International</span>
+          <span class="navbar__name-secondary">Academy</span>
+        </div>
+      </a>
+
+      <!-- Desktop Menu -->
+      <ul class="navbar__menu" role="list">
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="admissions.html">Admissions</a></li>
+        <li>
+          <a href="login.html" class="navbar__portal-btn">Portal Login</a>
+        </li>
+      </ul>
+
+      <!-- Hamburger (mobile) -->
+      <button class="navbar__toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-drawer" aria-label="Open navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div class="navbar__drawer" id="nav-drawer" aria-hidden="true" role="dialog" aria-label="Mobile navigation">
+    <a href="index.html" class="active" aria-current="page">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="admissions.html">Admissions</a>
+    <a href="login.html" class="drawer-portal-btn">Portal Login →</a>
+  </div>
+  <div class="drawer-overlay" id="drawer-overlay" aria-hidden="true"></div>
+
+  <!-- ═══════════════════════════════════════
+       HERO
+  ════════════════════════════════════════════ -->
+  <section class="hero" aria-label="Welcome to Oakridge International Academy">
+    <div class="hero__bg" role="img" aria-label="Students at Oakridge International Academy campus"></div>
+    <div class="hero__overlay" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <span class="hero__eyebrow">Oakridge International Academy</span>
+
+      <h1 class="hero__title">
+        Nurturing Minds from<br />
+        <em>First Steps</em> to Final Exams.
+      </h1>
+
+      <p class="hero__subtitle">
+        A comprehensive learning journey from Pre-School through Secondary School — where character, curiosity, and academic excellence converge.
+      </p>
+
+      <div class="hero__actions">
+        <a href="admissions.html" class="btn btn--gold btn--lg">Apply Now</a>
+        <a href="about.html" class="btn btn--outline btn--lg">Explore Campus</a>
+      </div>
+    </div>
+
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+
+    <div class="hero__accent" aria-hidden="true"></div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       STATS STRIP
+  ════════════════════════════════════════════ -->
+  <div class="stats-strip" aria-label="Key statistics">
+    <div class="stats-strip__grid">
+      <div class="stats-strip__item reveal">
+        <span class="stats-strip__value">15:1</span>
+        <span class="stats-strip__label">Student-to-Teacher Ratio</span>
+      </div>
+      <div class="stats-strip__item reveal reveal-delay-1">
+        <span class="stats-strip__value">100%</span>
+        <span class="stats-strip__label">WAEC / IGCSE Pass Rate</span>
+      </div>
+      <div class="stats-strip__item reveal reveal-delay-2">
+        <span class="stats-strip__value">3</span>
+        <span class="stats-strip__label">Educational Tiers</span>
+      </div>
+      <div class="stats-strip__item reveal reveal-delay-3">
+        <span class="stats-strip__value">20+</span>
+        <span class="stats-strip__label">Years of Excellence</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════
+       EDUCATIONAL TIERS
+  ════════════════════════════════════════════ -->
+  <section class="tiers section" aria-labelledby="tiers-heading">
+    <div class="container">
+      <header class="section-header section-header--center">
+        <span class="section-label">Our Programme Tiers</span>
+        <div class="gold-rule gold-rule--center" aria-hidden="true"></div>
+        <h2 class="section-title" id="tiers-heading">
+          A Complete Learning Journey
+        </h2>
+        <p class="section-subtitle">
+          From a child's very first classroom experience to advanced secondary certification — we walk every step of the academic journey with our students.
+        </p>
+      </header>
+
+      <div class="tiers__grid">
+
+        <!-- Pre-School -->
+        <article class="tier-card reveal" aria-labelledby="tier-preschool-title">
+          <div class="tier-card__img-wrap">
+            <img
+              class="tier-card__image"
+              src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=800&q=80&auto=format&fit=crop"
+              alt="Pre-school children engaged in play-based learning activities"
+              loading="lazy"
+            />
+            <span class="tier-card__img-badge badge">Ages 2–5</span>
+          </div>
+          <div class="tier-card__body">
+            <p class="tier-card__age">Pre-School · Early Years</p>
+            <h3 class="tier-card__title" id="tier-preschool-title">Pre-School</h3>
+            <p class="tier-card__desc">
+              A warm, play-based environment designed to awaken curiosity. Children develop foundational literacy, numeracy, and social-emotional skills through structured discovery.
+            </p>
+            <ul class="tier-card__features" aria-label="Key programme features">
+              <li class="tier-card__feature">
+                <span class="tier-card__feature-dot" aria-hidden="true"></span>
+                Play-based sensory learning
+              </li>
+              <li class="tier-card__feature">
+                <span class="tier-card__feature-dot" aria-hidden="true"></span>
+                Foundational literacy & numeracy
+              </li>
+              <li class="tier-card__feature">
+                <span class="tier-card__feature-dot" aria-hidden="true"></span>
+                Social & emotional development
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Primary School -->
+        <article class="tier-card reveal reveal-delay-1" aria-labelledby="tier-primary-title">
+          <div class="tier-card__img-wrap">
+            <img
+              class="tier-card__image"
+              src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=800&q=80&auto=format&fit=crop"
+              alt="Primary school students learning in a modern classroom"
+              loading="lazy"
+            />
+            <span class="tier-card__img-badge badge">Grades 1–6</span>
+          </div>
+          <div class="tier-card__body">
+            <p class="tier-card__age">Primary School</p>
+            <h3 class="tier-card__title" id="tier-primary-title">Primary School</h3>
+            <p class="tier-card__desc">
+              Core academic excellence built on rigorous Mathematics, Sciences, Critical Thinking, and Arts — nurturing confident, well-rounded learners prepared for higher study.
+            </p>
+            <ul class="tier-card__features" aria-label="Key programme features">
+              <li class="tier-card__feature">
+                <span class="tier-card__feature-dot" aria-hidden="true"></span>
+                Mathematics & Sciences focus
+              </li>
+              <li class="tier-card__feature">
+                <span class="tier-card__feature-dot" aria-hidden="true"></span>
+                Critical thinking curriculum
+              </li>
+              <li class="tier-card__feature">
+                <span class="tier-card__feature-dot" aria-hidden="true"></span>
+                Creative Arts integration
+              </li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Secondary School -->
+        <article class="tier-card reveal reveal-delay-2" aria-labelledby="tier-secondary-title">
+          <div class="tier-card__img-wrap">
+            <img
+              class="tier-card__image"
+              src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80&auto=format&fit=crop"
+              alt="Secondary school students collaborating on a project"
+              loading="lazy"
+            />
+            <span class="tier-card__img-badge badge">JSS–SSS</span>
+          </div>
+          <div class="tier-card__body">
+            <p class="tier-card__age">Secondary School · JSS & SSS</p>
+            <h3 class="tier-card__title" id="tier-secondary-title">Secondary School</h3>
+            <p class="tier-card__desc">
+              Academic excellence meets leadership development. Students prepare for WAEC, IGCSE, and university entrance with expert guidance and a 100% external exam pass record.
+            </p>
+            <ul class="tier-card__features" aria-label="Key programme features">
+              <li class="tier-card__feature">
+                <span class="tier-card__feature-dot" aria-hidden="true"></span>
+                WAEC & IGCSE certification prep
+              </li>
+              <li class="tier-card__feature">
+                <span class="tier-card__feature-dot" aria-hidden="true"></span>
+                Leadership & mentorship programme
+              </li>
+              <li class="tier-card__feature">
+                <span class="tier-card__feature-dot" aria-hidden="true"></span>
+                University entrance guidance
+              </li>
+            </ul>
+          </div>
+        </article>
+
+      </div><!-- /.tiers__grid -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       LATEST NEWS & EVENTS — .gallery required
+  ════════════════════════════════════════════ -->
+  <section class="news-section section" aria-labelledby="news-heading">
+    <div class="container">
+      <header class="section-header section-header--center">
+        <span class="section-label">Campus Life</span>
+        <div class="gold-rule gold-rule--center" aria-hidden="true"></div>
+        <h2 class="section-title" id="news-heading">Latest News &amp; Events</h2>
+        <p class="section-subtitle">
+          Stay up to date with the vibrant happenings across all three of our academic divisions.
+        </p>
+      </header>
+
+      <!-- REQUIRED class: gallery -->
+      <div class="gallery" role="list" aria-label="Latest news and events">
+
+        <!-- Card 1: Sports -->
+        <article class="news-card reveal" role="listitem" aria-labelledby="news-card-1-title">
+          <div class="news-card__image-wrap">
+            <img
+              class="news-card__image"
+              src="https://images.unsplash.com/photo-1700914297215-6c15cb2d55f3?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Students competing in the inter-house sports day event"
+              loading="lazy"
+            />
+            <span class="news-card__cat badge">Sports</span>
+          </div>
+          <div class="news-card__body">
+            <time class="news-card__date" datetime="2026-05-23">May 23, 2026</time>
+            <h3 class="news-card__title" id="news-card-1-title">
+              Annual Inter-House Sports Competition Coming Up This Friday! Clear Your Schedules.
+            </h3>
+            <p class="news-card__excerpt">
+              Gold, Blue, Green, and Red Houses go head-to-head across athletics, football, and swimming events in our most anticipated inter-house showdown of the academic year.
+            </p>
+            <a href="#" class="news-card__link" aria-label="Read more about the Inter-House Sports Competition">
+              Read more <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 2: Pre-School -->
+        <article class="news-card reveal reveal-delay-1" role="listitem" aria-labelledby="news-card-2-title">
+          <div class="news-card__image-wrap">
+            <img
+              class="news-card__image"
+              src="https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=700&q=80&auto=format&fit=crop"
+              alt="Pre-school toddlers exploring coloured paints during Color Day activity"
+              loading="lazy"
+            />
+            <span class="news-card__cat badge">Pre-School</span>
+          </div>
+          <div class="news-card__body">
+            <time class="news-card__date" datetime="2026-05-20">May 20, 2026</time>
+            <h3 class="news-card__title" id="news-card-2-title">
+              Pre-School Color Day: Our Little Toddlers Explore the World of Primary Shades.
+            </h3>
+            <p class="news-card__excerpt">
+              A burst of creativity and colour as our youngest learners discovered mixing, blending, and painting their way through the primary colour spectrum in a joyful, guided exploration.
+            </p>
+            <a href="#" class="news-card__link" aria-label="Read more about Pre-School Color Day">
+              Read more <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Card 3: Secondary -->
+        <article class="news-card reveal reveal-delay-2" role="listitem" aria-labelledby="news-card-3-title">
+          <div class="news-card__image-wrap">
+            <img
+              class="news-card__image"
+              src="https://images.unsplash.com/photo-1581093450021-4a7360e9a6b5?w=700&q=80&auto=format&fit=crop"
+              alt="Secondary school students presenting their autonomous robotics projects"
+              loading="lazy"
+            />
+            <span class="news-card__cat badge">Secondary</span>
+          </div>
+          <div class="news-card__body">
+            <time class="news-card__date" datetime="2026-05-18">May 18, 2026</time>
+            <h3 class="news-card__title" id="news-card-3-title">
+              Secondary Science Fair: Senior Students Showcase Autonomous Robotics Projects.
+            </h3>
+            <p class="news-card__excerpt">
+              SSS2 and SSS3 students wowed judges and parents alike with self-programmed autonomous robots, demonstrating cutting-edge engineering thinking and technical problem-solving skills.
+            </p>
+            <a href="#" class="news-card__link" aria-label="Read more about the Secondary Science Fair">
+              Read more <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </article>
+
+      </div><!-- /.gallery -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       CTA BANNER
+  ════════════════════════════════════════════ -->
+  <section class="cta-banner" aria-labelledby="cta-heading">
+    <div class="cta-banner__pattern" aria-hidden="true"></div>
+    <div class="cta-banner__content">
+      <h2 class="cta-banner__title" id="cta-heading">
+        Begin Your Child's <em style="color:var(--secondary-light);font-style:italic;">OIA Journey</em> Today.
+      </h2>
+      <p class="cta-banner__subtitle">
+        Spaces for the 2026/2027 academic year are filling fast. Submit your application and take the first step towards a transformative education.
+      </p>
+      <div class="cta-banner__actions">
+        <a href="admissions.html" class="btn btn--gold btn--lg">Apply Now</a>
+        <a href="about.html" class="btn btn--outline btn--lg">Learn About OIA</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+
+        <!-- Brand col -->
+        <div class="footer__brand">
+          <div class="navbar__crest" aria-hidden="true">OIA</div>
+          <p class="footer__brand-name">Oakridge International Academy</p>
+          <p class="footer__motto">Rooted in Values, Branching into Excellence</p>
+          <p class="footer__desc">
+            Providing world-class education from Pre-School through Secondary School since 2004. Building tomorrow's leaders, today.
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div>
+          <p class="footer__col-title">Quick Links</p>
+          <ul class="footer__links" role="list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="admissions.html">Admissions</a></li>
+            <li><a href="login.html">Portal Login</a></li>
+          </ul>
+        </div>
+
+        <!-- Programmes -->
+        <div>
+          <p class="footer__col-title">Programmes</p>
+          <ul class="footer__links" role="list">
+            <li><a href="about.html#preschool">Pre-School (Ages 2–5)</a></li>
+            <li><a href="about.html#primary">Primary School (Gr. 1–6)</a></li>
+            <li><a href="about.html#secondary">Secondary School</a></li>
+            <li><a href="admissions.html">Fees & Admissions</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact -->
+        <div>
+          <p class="footer__col-title">Contact Us</p>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon" aria-hidden="true">📍</span>
+            <span>15 Academy Boulevard, Lekki Phase 1, Lagos, Nigeria.</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon" aria-hidden="true">📞</span>
+            <span>+234 (0) 800 OIA LEARN</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon" aria-hidden="true">✉️</span>
+            <span>info@oakridgeacademy.edu.ng</span>
+          </div>
+          <div class="footer__contact-item">
+            <span class="footer__contact-icon" aria-hidden="true">🕐</span>
+            <span>Mon–Fri: 7:30 AM – 4:00 PM</span>
+          </div>
+        </div>
+
+      </div><!-- /.footer__grid -->
+
+      <div class="footer__bottom">
+        <p class="footer__copy">
+          &copy; 2026 Oakridge International Academy. All rights reserved.
+        </p>
+        <nav class="footer__bottom-links" aria-label="Legal links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Safeguarding</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>

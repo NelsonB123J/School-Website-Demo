@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Oakridge International Academy — Student and Teacher Portal Login." />
+  <title>Portal Login | Oakridge International Academy</title>
+
+  <link rel="stylesheet" href="css/variables.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/components/login.css" />
+</head>
+<body>
+
+  <div class="login-page">
+
+    <!-- Decorative background circle -->
+    <div class="login-page__deco-circle" aria-hidden="true"></div>
+
+    <!-- ── Minimal top nav ── -->
+    <div class="login-nav" role="banner">
+      <a href="index.html" class="login-nav__brand" aria-label="Return to Oakridge International Academy homepage">
+        <div class="navbar__crest" aria-hidden="true">OIA</div>
+        <span class="login-nav__brand-name">Oakridge International Academy</span>
+      </a>
+      <a href="index.html" class="login-nav__back" aria-label="Back to main website">
+        <span aria-hidden="true">←</span> Back to Website
+      </a>
+    </div>
+
+    <!-- ── Login card ── -->
+    <main class="login-main" id="login-main">
+
+      <div class="login-card" role="main" aria-label="Portal login form">
+
+        <!-- Card header -->
+        <div class="login-card__header">
+          <div class="login-card__crest" aria-hidden="true">OIA</div>
+          <h1 class="login-card__school-name">Oakridge International Academy</h1>
+          <p class="login-card__portal-label">Student &amp; Staff Portal</p>
+        </div>
+
+        <!-- Card body -->
+        <div class="login-card__body">
+
+          <!-- Role toggle segmented control -->
+          <fieldset style="border:none;padding:0;margin-bottom:var(--space-2);">
+            <legend style="font-size:var(--text-sm);font-weight:600;color:var(--text-dark);margin-bottom:var(--space-3);display:block;">
+              I am logging in as:
+            </legend>
+
+            <div class="role-toggle" role="group" aria-label="Select your role">
+
+              <div class="role-toggle__option">
+                <input
+                  type="radio"
+                  name="userRole"
+                  id="role-student"
+                  value="student"
+                  class="role-toggle__input"
+                  checked
+                  aria-label="I am a Student"
+                />
+                <label for="role-student" class="role-toggle__label">
+                  <span class="role-toggle__icon" aria-hidden="true">🎒</span>
+                  I am a Student
+                </label>
+              </div>
+
+              <div class="role-toggle__divider" aria-hidden="true"></div>
+
+              <div class="role-toggle__option">
+                <input
+                  type="radio"
+                  name="userRole"
+                  id="role-teacher"
+                  value="teacher"
+                  class="role-toggle__input"
+                  aria-label="I am a Teacher"
+                />
+                <label for="role-teacher" class="role-toggle__label">
+                  <span class="role-toggle__icon" aria-hidden="true">📚</span>
+                  I am a Teacher
+                </label>
+              </div>
+
+            </div><!-- /.role-toggle -->
+          </fieldset>
+
+          <!-- Role indicator (live feedback) -->
+          <div class="role-indicator" id="role-indicator" aria-live="polite" aria-atomic="true">
+            <span class="role-indicator__dot" aria-hidden="true"></span>
+            Logging in as: <span class="role-indicator__text" id="role-indicator-text">Student</span>
+          </div>
+
+          <!-- Login form -->
+          <form id="login-form" novalidate aria-label="Portal login credentials">
+
+            <div class="form-group">
+              <label for="username" class="form-label">Username / Student ID</label>
+              <input
+                type="text"
+                id="username"
+                name="username"
+                class="form-input"
+                placeholder="e.g. tunde.fashola or OIA/2025/0042"
+                autocomplete="username"
+                aria-required="true"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="password" class="form-label">Password</label>
+              <div class="password-input-wrap">
+                <input
+                  type="password"
+                  id="password"
+                  name="password"
+                  class="form-input"
+                  placeholder="Enter your password"
+                  autocomplete="current-password"
+                  aria-required="true"
+                  required
+                />
+                <!-- Show/hide password toggle -->
+                <button
+                  type="button"
+                  class="password-toggle-btn"
+                  id="password-toggle"
+                  aria-label="Show password"
+                  aria-pressed="false"
+                >
+                  👁️
+                </button>
+              </div>
+            </div>
+
+            <div style="display:flex;justify-content:flex-end;margin-top:calc(-1 * var(--space-3));margin-bottom:var(--space-4);">
+              <a href="#" style="font-size:var(--text-xs);color:var(--primary-color);font-weight:500;">
+                Forgot your password?
+              </a>
+            </div>
+
+            <!-- Error message container (shown by JS if needed) -->
+            <div
+              id="login-error"
+              role="alert"
+              aria-live="assertive"
+              style="display:none;background:rgba(239,68,68,0.08);border:1px solid rgba(239,68,68,0.25);border-radius:var(--radius-md);padding:var(--space-3) var(--space-4);font-size:var(--text-sm);color:#B91C1C;margin-bottom:var(--space-4);"
+            ></div>
+
+            <button type="submit" class="login-submit-btn" id="login-submit-btn">
+              <span aria-hidden="true">🔓</span>
+              Access Portal
+            </button>
+
+          </form>
+
+        </div><!-- /.login-card__body -->
+
+        <!-- Card footer -->
+        <div class="login-card__footer">
+          <p class="login-card__footer-text">
+            New student? <a href="admissions.html">Apply for admission →</a>
+          </p>
+          <p class="login-card__footer-text" style="margin-top:var(--space-2);">
+            Having trouble? <a href="mailto:itsupport@oakridgeacademy.edu.ng">Contact IT Support</a>
+          </p>
+        </div>
+
+      </div><!-- /.login-card -->
+    </main>
+
+    <!-- Bottom disclaimer -->
+    <p style="position:relative;z-index:2;text-align:center;padding:var(--space-4) var(--space-5);font-size:var(--text-xs);color:rgba(247,249,252,0.35);">
+      &copy; 2026 Oakridge International Academy. This portal is for authorised users only.
+    </p>
+
+  </div><!-- /.login-page -->
+
+  <script src="js/login.js"></script>
+</body>
+</html>
